@@ -4,15 +4,17 @@ export interface Pub {
 }
 export const publications: Pub[] = [
   {
+    title: 'A Behavioral Theory for Distributed Systems with Weak Recovery',
+    authors: ['Giovanni Fabbretti', 'Ivan Lanese', 'Jean-Bernard Stefani'], kind: 'Journal', year: 2025,
+    venue: 'Logical Methods in Computer Science, Volume 21, Issue 3 (July 2025)',
+    doi: '10.46298/lmcs-21(3:1)2025', url: 'https://arxiv.org/abs/2406.12574',
+    note: 'Journal version of the 2024 arXiv preprint.',
+  },
+  {
     title: 'A Theory of Reversible Distributed Systems with Failures and Recovery',
     authors: ['Giovanni Fabbretti'], kind: 'PhD thesis', year: 2024,
     venue: 'Université Grenoble Alpes, Inria. Defended 11 October 2024',
     url: 'https://theses.hal.science/tel-05020404', pdf: '/files/fabbretti-phd-thesis-2024.pdf',
-  },
-  {
-    title: 'A Behavioral Theory for Distributed Systems with Weak Recovery',
-    authors: ['Giovanni Fabbretti', 'Ivan Lanese', 'Jean-Bernard Stefani'], kind: 'Preprint', year: 2024,
-    venue: 'arXiv:2406.12574', doi: '10.48550/arXiv.2406.12574', url: 'https://arxiv.org/abs/2406.12574',
   },
   {
     title: 'Reversibility with Holes (Work in Progress)',
