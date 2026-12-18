@@ -1,0 +1,29 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base>
+  <section class="hero">
+    <img src="/prof_pic.jpg" alt="Giovanni Fabbretti" width="150" height="150" />
+    <div>
+      <h1>Giovanni Fabbretti</h1>
+      <p class="muted">Software Engineer at Amadeus · Sophia Antipolis, France<br />PhD in Computer Science (Inria, Université Grenoble Alpes)</p>
+    </div>
+  </section>
+
+  <p>I'm a software engineer working on high-performance C++ services for airline shopping at <strong>Amadeus</strong>, where I also work on performance, FinOps and AI-assisted development workflows. I joined in January 2025.</p>
+  <p>Before that I did a PhD at <strong>Inria</strong> (SPADES team, Grenoble) under the supervision of <a href="https://team.inria.fr/spades/jean-bernard-stefani/">Jean-Bernard Stefani</a> and <a href="https://www.cs.unibo.it/~lanese/">Ivan Lanese</a>. I defended in October 2024 a thesis on <a href="/publications/">a theory of reversible distributed systems with failures and recovery</a>: how to undo, replay and reason about the behaviour of concurrent systems like Erlang programs, including when parts of them crash and come back.</p>
+  <p>I come from Pesaro, on the Adriatic coast of Italy, studied in Bologna, did my PhD in Grenoble and now live in Antibes.</p>
+
+  <h2>Elsewhere on this site</h2>
+  <ul>
+    <li><a href="/publications/">Publications</a>: papers and my PhD thesis</li>
+    <li><a href="/cv/">CV</a>: online and as a PDF</li>
+    <li><a href="/blog/">Blog</a>: notes on engineering, performance and formal methods (coming soon)</li>
+  </ul>
+  <style>
+    .hero{display:flex;gap:24px;align-items:center;margin-bottom:12px}
+    .hero img{width:150px;height:150px;border-radius:50%;object-fit:cover;object-position:center 20%}
+    .hero h1{margin-bottom:.2em}.hero p{margin:0}
+    @media(max-width:520px){.hero{flex-direction:column;align-items:flex-start}}
+  </style>
+</Base>

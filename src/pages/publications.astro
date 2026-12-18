@@ -1,0 +1,33 @@
+---
+import Base from '../layouts/Base.astro';
+import { publications } from '../data/publications';
+const years = [...new Set(publications.map(p => p.year))];
+const authors = (a: string[]) => a.map(n => n === 'Giovanni Fabbretti' ? `<strong>${n}</strong>` : n).join(', ');
+---
+<Base title="Publications">
+  <h1>Publications</h1>
+  <p class="muted">Also on <a href="https://orcid.org/0000-0003-3002-0697">ORCID</a>, <a href="https://dblp.org/pid/296/0034.html">DBLP</a> and <a href="https://theses.hal.science/tel-05020404">HAL</a>.</p>
+  {years.map(y => (
+    <section>
+      <h2>{y}</h2>
+      {publications.filter(p => p.year === y).map(p => (
+        <article>
+          <div class="t">{p.title} <span class="chip">{p.kind}</span></div>
+          <div set:html={authors(p.authors)} />
+          <div class="muted">{p.venue}</div>
+          <div class="links">
+            {p.doi && <a href={`https://doi.org/${p.doi}`}>DOI</a>}
+            {p.url && <a href={p.url}>{p.url.includes('arxiv') ? 'arXiv' : 'HAL'}</a>}
+            {p.pdf && <a href={p.pdf}>PDF</a>}
+            {p.code && <a href={p.code}>Code</a>}
+          </div>
+          {p.note && <div class="muted small">{p.note}</div>}
+        </article>
+      ))}
+    </section>
+  ))}
+  <style>
+    article{margin:0 0 22px}.t{font-weight:600}.small{font-size:.85rem}
+    .links{display:flex;gap:14px;font-size:.9rem;margin-top:2px}
+  </style>
+</Base>

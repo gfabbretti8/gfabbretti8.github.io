@@ -1,0 +1,52 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base title="CV">
+  <h1>Curriculum vitae</h1>
+  <p><a href="/files/giovanni-fabbretti-cv.pdf">Download as PDF</a> · <span class="muted">Last updated December 2026</span></p>
+
+  <h2>Summary</h2>
+  <p>Software engineer specializing in high-performance C++ systems and cloud-native infrastructure. Optimizes mission-critical services handling 45K+ transactions per second and delivers measurable efficiency gains, including an 84% cloud-cost reduction (€25K → €4K per month). PhD in Computer Science with a background in distributed systems and formal methods; comfortable across the full delivery lifecycle, from low-level profiling to production on-call.</p>
+
+  <h2>Work experience</h2>
+  <div class="job"><div class="h"><strong>Software Engineer, Amadeus</strong><span>Jan 2025 – present</span></div><div class="muted">Sophia Antipolis, France</div>
+  <ul>
+    <li>Develop and optimize high-performance C++ services for airline shopping, sustaining up to 45K transactions per second under strict latency and reliability constraints.</li>
+    <li>Reduced the monthly infrastructure cost of a backend service from €25K to €4K (−84%) through targeted FinOps and performance optimization.</li>
+    <li>Profile and eliminate bottlenecks with Linux low-level tooling (perf, Valgrind): 6% CPU reduction over one year and up to 10× faster component builds via distributed ccache.</li>
+    <li>Drive AI-assisted development within the AI First team, introducing agentic workflows into a legacy codebase and accelerating routine development tasks by up to 3×.</li>
+    <li>Own DevOps across the delivery lifecycle: release management, CI pipeline maintenance and 24/7 on-call production support.</li>
+  </ul></div>
+  <div class="job"><div class="h"><strong>Doctoral Researcher, Inria</strong><span>Mar 2021 – Oct 2024</span></div><div class="muted">Grenoble, France · Formal methods &amp; distributed systems</div>
+  <ul>
+    <li>Developed a formal semantics for Erlang covering the functional, concurrent and distributed aspects of the language, enabling reversible debugging of distributed programs.</li>
+    <li>Designed a data structure to track causal dependencies between concurrent processes, simplifying analyses such as computing the consequences of a given action.</li>
+    <li>Authored peer-reviewed papers at international conferences; see <a href="/publications/">publications</a>.</li>
+  </ul></div>
+
+  <h2>Freelance &amp; consulting</h2>
+  <div class="job"><div class="h"><strong>Site Reliability Engineer, Virtuale Wellbeing</strong><span>Dec 2025 – present</span></div><div class="muted">Remote</div>
+  <ul>
+    <li>Manage Kubernetes (K3s) infrastructure and GitOps delivery with ArgoCD and Helm: deployment, configuration management and continuous delivery pipelines.</li>
+    <li>Administer DNS and networking services, maintaining high-availability infrastructure across development and production environments.</li>
+  </ul></div>
+
+  <h2>Skills</h2>
+  <ul>
+    <li><strong>Programming:</strong> C++ (CMake), Python, Erlang, JavaScript/Node.js, Maude</li>
+    <li><strong>Infrastructure &amp; DevOps:</strong> Kubernetes, ArgoCD, Helm, Docker, CI/CD, Git, DNS</li>
+    <li><strong>Performance &amp; debugging:</strong> perf, Valgrind, distributed ccache, code instrumentation, AST transformation</li>
+    <li><strong>Distributed systems &amp; formal methods:</strong> actor model, MPI, concurrent programming, process calculi, term rewriting, property verification</li>
+  </ul>
+
+  <h2>Education</h2>
+  <div class="job"><div class="h"><strong>PhD in Computer Science, Université Grenoble Alpes (Inria)</strong><span>Mar 2021 – Oct 2024</span></div></div>
+  <div class="job"><div class="h"><strong>MSc in Computer Science, University of Bologna</strong><span>Sep 2018 – Dec 2020</span></div></div>
+
+  <h2>Languages</h2>
+  <p>Italian (native), English (C1), French (C1).</p>
+  <style>
+    .job{margin-bottom:18px}.h{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.h span{color:var(--mute);font-size:.9rem}
+    ul{padding-left:1.2em}li{margin:.25em 0}
+  </style>
+</Base>
